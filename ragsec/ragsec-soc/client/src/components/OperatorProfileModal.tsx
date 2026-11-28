@@ -34,12 +34,12 @@ export interface UserProfile {
 export const DEFAULT_OPERATORS: UserProfile[] = [
   {
     id: "op-001",
-    name: "Alex Vance",
-    email: "alex.vance@ragsec.local",
+    name: "Kushal Medipally",
+    email: "kushal.medipally@ragsec.local",
     role: "ADMIN",
     roleLabel: "SOC Director & Admin (Tier-3)",
     clearance: "Top Secret // Compartmented (TS/SCI)",
-    avatarInitial: "AV",
+    avatarInitial: "KM",
     isAuthenticated: true,
     lastLogin: "Active Now"
   },
@@ -577,7 +577,7 @@ export function OperatorProfileModal({
                 <label className="text-[11px] text-[#8E8E93] block mb-1">Operator Identifier / Email</label>
                 <input
                   type="text"
-                  placeholder="alex.vance@ragsec.local or Admin"
+                  placeholder="kushal.medipally@ragsec.local or Admin"
                   value={loginEmail}
                   onChange={(e) => setLoginEmail(e.target.value)}
                   className="w-full px-3 py-2 rounded-xl bg-white/[0.04] border border-white/[0.08] text-white text-xs focus:outline-none focus:border-blue-500/60"

@@ -93,5 +93,24 @@
     "last_seen": "Just connected",
     "is_remote": true,
     "mac_address": "00:50:56:54:FE:90"
+  },
+  {
+    "id": "DEV-HARISLAPTOP",
+    "hostname": "Hari's Laptop",
+    "ip_address": "10.21.57.198",
+    "port": 8000,
+    "remote_url": "http://10.21.57.198:8000",
+    "device_type": "Remote Laptop",
+    "os_type": "Windows 11 Enterprise (23H2)",
+    "segment": "Core Engineering Subnet",
+    "criticality": "high",
+    "status": "active",
+    "latency_ms": 2.1,
+    "threats_active": 0,
+    "agent_version": "Sentinel v2.4-Fleet",
+    "sandbox_enclave_path": "monitored_workspace/fleet_sandboxes/DEV-HARISLAPTOP/",
+    "last_seen": "Just connected",
+    "is_remote": true,
+    "mac_address": "00:50:56:38:FE:90"
   }
 ]

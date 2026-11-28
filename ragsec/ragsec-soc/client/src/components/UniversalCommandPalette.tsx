@@ -23,7 +23,6 @@ import {
   ShieldCheck,
   RefreshCw,
   Flame,
-  ShieldAlert,
   FileText
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -62,7 +61,9 @@ export const UniversalCommandPalette: React.FC<UniversalCommandPaletteProps> = (
   onOpenBrainModal,
   onOpenUserModal,
   activeModel,
-  onSearchCTI
+  onSearchCTI,
+  onTriggerScenario,
+  onOpenExecutiveBrief
 }) => {
   const [query, setQuery] = useState("");
   const [selectedIndex, setSelectedIndex] = useState(0);
